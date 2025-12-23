@@ -1,0 +1,12 @@
+# Agentic RAG 의존성
+# uv 없이 설치: pip install -r requirements.txt
+
+# Claude Agent SDK - 로컬 Claude CLI를 Python에서 사용
+# (구 claude-code-sdk에서 이름 변경됨)
+claude-agent-sdk>=0.1.0
+
+# ChromaDB - 벡터 저장소 (문서를 벡터로 저장하고 유사도 검색)
+chromadb>=0.4.0
+
+# AnyIO - 비동기 처리 (asyncio/trio 호환)
+anyio>=4.0.0
