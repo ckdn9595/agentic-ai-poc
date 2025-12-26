@@ -197,7 +197,7 @@ async def demo_mode(agent: AgenticRAG):
 async def main():
     """메인 함수"""
     import argparse
-
+    
     parser = argparse.ArgumentParser(
         description="Agentic RAG - 스스로 판단하고 재검색하는 RAG 시스템"
     )
@@ -221,7 +221,6 @@ async def main():
 
     args = parser.parse_args()
 
-    print(args.mode)
     # 배너 출력
     print_banner()
 
